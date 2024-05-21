@@ -7,5 +7,5 @@
 ## :coffee: 3. 스프린트 회고록
 - [1차 스프린트 회고록](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
-## :memo: 3. 기타 자료
+## :memo: 4. 기타 자료
 - [팀 컨벤션](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
