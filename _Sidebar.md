@@ -3,6 +3,7 @@
 
 ## :coffee: 2. 데일리 스크럼 회고록
 - [5월20일 ~ 5월26일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/5%EC%9B%9420%EC%9D%BC-~-5%EC%9B%9426%EC%9D%BC)
+- [5월27일 ~ 6월02일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/5%EC%9B%9427%EC%9D%BC-~-6%EC%9B%9402%EC%9D%BC)
 
 ## :coffee: 3. 스프린트 회고록
 - [1차 스프린트 회고록](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
