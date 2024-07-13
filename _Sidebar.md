@@ -9,7 +9,7 @@
 - [6월17일 ~ 6월23일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/6%EC%9B%9417%EC%9D%BC-~-6%EC%9B%9423%EC%9D%BC)
 - [6월24일 ~ 6월30일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/6%EC%9B%94-24%EC%9D%BC-~-6%EC%9B%94-30%EC%9D%BC)
 - [7월01일 ~ 7월07일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/7%EC%9B%94-01%EC%9D%BC-~-7%EC%9B%94-07%EC%9D%BC)
-- [7월08일 ~ 7월14일]
+- [7월08일 ~ 7월14일](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/7%EC%9B%94-08%EC%9D%BC-~-7%EC%9B%94-14%EC%9D%BC)
 
 ## :coffee: 3. 스프린트 회고록
 - [스프린트 회고록](https://github.com/ClothingStoreService/clothstar_v2.0/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
